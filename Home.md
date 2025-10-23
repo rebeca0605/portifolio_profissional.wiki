@@ -56,22 +56,30 @@ O projeto visa criar um portfólio digital estático que destaque os melhores tr
 
 >  Marcos |    Previsão   |
 > --------|---------------------------------------------|
-> Conteúdo dos Estudos de Caso Finalizado     |D+10     |
-> Layout Visual Aprovado                      | D+20    |
-> Versão Beta Online para Testes              | D+35    |
-> Lançamento Oficial (Portfólio 1.0)          | D+45    |
+> Aprovação do TAP (Início Formal do Projeto)     |23/10/2025     |
+> Conteúdo Pronto (Textos e Imagens dos Projetos)                      | 3 dias    |
+> Design da Estrutura Aprovado              | 5 dias    |
+> Portfólio em Desenvolvimento (Codificação das Páginas)          | 15 dias    |
+> Testes de Responsividade e Correção de Bugs (Beta) | 18 dias |
+> Portfólio Lançado (Online) | 3 semanas|
 
 ## Riscos
-- **Risco 1:** Atraso na finalização do conteúdo visual dos estudos de caso (Impacto: Alto / Probabilidade: Média). <br>
-- **Risco 2:** Problemas técnicos inesperados com o servidor de hospedagem ou domínio (Impacto: Médio / Probabilidade: Baixa). <br>
-- **Risco 3:** Falha na otimização de velocidade do site (PageSpeed Insights), afetando a experiência do usuário (Impacto: Alto / Probabilidade: Média). <br>
+**Risco 1:** Atraso na Finalização do Conteúdo de Destaque. Atraso na seleção, escrita e produção final dos recursos visuais (imagens, vídeos) dos projetos que serão exibidos, comprometendo o marco de D+3. (Impacto: Alto / Probabilidade: Média). <br>
+
+**Risco 2:** Revisão Prolongada do Design. Demora na aprovação final do layout e da estrutura visual, consumindo o tempo apertado reservado para a etapa de Design (D+5) e atrasando o início da codificação. (Impacto: Médio / Probabilidade: Média). <br>
+
+**Risco 3:** Falha na Otimização de Performance. O portfólio apresenta baixa velocidade de carregamento (nota inferior a 90/100 no PageSpeed Insights) ou não funciona perfeitamente em dispositivos móveis, comprometendo o critério de sucesso. (Impacto: Alto / Probabilidade: Média). <br>
+
+**Risco 4:** Bugs na Codificação. Dificuldades técnicas ou erros inesperados na codificação (D+15) que exigem mais tempo do que o previsto para testes e correções (D+18), ameaçando o prazo final de 3 semanas. (Impacto: Alto / Probabilidade: Média). <br>
+
+**Risco 5:** Restrições de Hospedagem/Domínio. Problemas na aquisição ou configuração do domínio e/ou hospedagem (ex: incompatibilidade de servidor ou tempo de propagação do DNS), impedindo a publicação no prazo de 3 semanas. (Impacto: Médio / Probabilidade: Baixa). <br>
 
 ## Fluxo de Caixa do Projeto
 
->  Tipo   |    Descrição   | Valor (R$) |
+>  Marcos do Projeto (3 semanas)   |    Esforço Estimado (Horas)   | Custo Calculado (R$ 18,18/h) |
 > --------|--------------|------------------------------|
-> Saída   | Aquisição de Domínio (Anual)|- 50,00|
-> Saída   | Hospedagem (Plano Anual)    |- 200,00|
-> Entrada | Valor Agregado ao Profissional (Estimativa de Economia em Serviços)    |+ 1.000,00|
-> Saída   | Horas Próprias Dedicadas (Custo de Oportunidade)    |- 500,00|
-> Valor Presente Líquido (VPL) | Resultado financeiro (simplificado) | + 250,00
+> Planejamento & Conteúdo (Definição de estilo, estrutura e textos)   | 8 horas |R$ 145,44|
+> Design e Codificação da Estrutura Core (Home, Sobre Mim e Base)   | 15 horas |R$ 272,70|
+> Integração dos Projetos (Inclusão e detalhamento dos 4 estudos de caso) | 15 horas  |R$ 272,70|
+> Refinamento, Testes de Responsividade e Otimização de Performance   | 10 horas  |R$ 181,80|
+> TOTAL | 48 horas | R$ 872,64

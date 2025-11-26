@@ -1,9 +1,9 @@
 # Portifólio profissional
 ***
 
->  Versão |    Data   |     Autor    |
-> --------|-----------|--------------|
-> 1.0     |16/10/2025 | Rebeca Gomes
+>  Versão |    Data    |     Autor    |
+> --------|------------|--------------|
+> 1.0     | 16/10/2025 | Rebeca Gomes |
 
 
 ## Objetivo do projeto:

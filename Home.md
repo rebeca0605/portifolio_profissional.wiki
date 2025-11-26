@@ -20,22 +20,18 @@ O projeto visa criar um portfólio digital estático que destaque os melhores tr
  **Descrição de Alto Nível:** Criação de um website de portfólio moderno, hospedado em domínio próprio, apresentando 4-6 estudos de caso completos (projetos de Design Gráfico e UX/UI). O portfólio deve incluir uma seção "Sobre Mim" e formulário de contato. <br>
 
 **Requisitos Principais:** <br>
-- Layout limpo e minimalista, focado na exibição dos projetos.
-- Integração com Google Analytics.
-- Implementação de SEO básico para indexação em mecanismos de busca.
+- Layout limpo, minimalista e responsivo, focado na exibição dos projetos.
 - Compatibilidade com os principais navegadores (Chrome, Firefox, Safari).
 
 
 ## Premissas e Restrições
 **Premissas:**
-
   - Os estudos de caso e projetos já estão 80% finalizados e com material visual de alta qualidade disponível. <br>
-  - O orçamento alocado para hospedagem e domínio será suficiente para 1 ano. <br>
 
 **Restrições:**
   - Prazo: O projeto deve ser concluído e lançado em, no máximo, 45 dias corridos (restrição de tempo). <br>
-  - Orçamento: Custos limitados à taxa anual de domínio e hospedagem, sem contratação de serviços profissionais de escrita ou fotografia (restrição de custo). <br>
-  -Escopo: A funcionalidade de blog não fará parte desta versão inicial (restrição de escopo). <br>
+  - Orçamento: Sem custos adicionais; o projeto será desenvolvido utilizando apenas recursos gratuitos. <br>
+  - Escopo: Funcionalidades básicas de visualizações e clicar em tags. <br>
 
 
 ## Entregáveis:
